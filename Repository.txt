@@ -1,0 +1,10 @@
+Project 2_Exploratory Data Analysis/
+│
+├── Data/
+│   └── Dataset for Data Analytics.xlsx
+│
+├── Project_2_Ecommerce_Sales_EDA.ipynb
+├── requirements.txt
+├── Repository.txt
+├── README.md
+└── EDA_Workflow_Infographic.png
